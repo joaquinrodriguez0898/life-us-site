@@ -41,7 +41,7 @@
       btn.disabled=true;btn.textContent='Enviando...';
       fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(form)))})
         .then(function(r){return r.json()})
-        .then(function(d){if(d.success){form.classList.add('is-success')}else{errNote.style.display='block'}})
+        .then(function(d){if(d.success){form.classList.add('is-success');var ln=form.querySelector('[name=linea]');document.dispatchEvent(new CustomEvent('lf:lead',{detail:{linea:ln?ln.value:''}}))}else{errNote.style.display='block'}})
         .catch(function(){errNote.style.display='block'})
         .finally(function(){btn.disabled=false;btn.innerHTML=label});
     });

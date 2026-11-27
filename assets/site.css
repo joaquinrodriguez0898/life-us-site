@@ -346,3 +346,14 @@ mark{background:linear-gradient(180deg,transparent 58%,var(--lime) 58%,var(--lim
 .bp{position:relative;border:1px solid var(--ink);box-shadow:8px 8px 0 var(--lime);background:var(--ink);overflow:hidden}
 .bp svg{display:block;width:100%;height:auto}
 @media (max-width:640px){.bp{box-shadow:5px 5px 0 var(--lime)}}
+
+/* ===== AVISO DE COOKIES ===== */
+.ck-b{position:fixed;left:22px;bottom:22px;z-index:80;max-width:420px;background:#fff;color:var(--ink);border:1px solid var(--ink);box-shadow:6px 6px 0 var(--lime);padding:20px 22px}
+.ck-b p{font-size:14px;line-height:1.55;margin-bottom:14px}
+.ck-b div{display:flex;gap:10px}
+.ck-b button{flex:1;font-family:var(--fh);font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;border:1.5px solid var(--ink);cursor:pointer;transition:.2s}
+.ck-y{background:var(--ink);color:#fff}.ck-y:hover{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.ck-n{background:transparent;color:var(--ink)}.ck-n:hover{background:var(--g100)}
+.ck-l{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+@media (max-width:640px){.ck-b{left:12px;right:12px;bottom:12px;max-width:none}.has-ck .wa-float{display:none}}
+@media (max-width:960px){.sw .sw-t{display:none}.sw-in{justify-content:center}}
